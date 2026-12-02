@@ -8,8 +8,11 @@
 # https://github.com/smittix/fedorable/blob/main/fedorable.sh
 
 pkgs=(
-    # font
-    nerd-fonts
+    # nerd font
+    adwaitamono-nerd-fonts
+    hack-nerd-fonts 
+    firacode-nerd-fonts 
+    firamono-nerd-fonts
     # dev
     dnf-utils
     uuid

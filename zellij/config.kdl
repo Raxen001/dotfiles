@@ -342,6 +342,9 @@ mouse_mode true
 //
 // scroll_buffer_size 10000
 
+// should make it so that mouse scroll doesn't fucking start me in scroll mode.
+scroll_mode_sync false
+
 // Provide a command to execute when copying text. The text will be piped to
 // the stdin of the program to perform the copy. This can be used with
 // terminal emulators which do not support the OSC 52 ANSI control sequence
