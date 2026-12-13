@@ -24,11 +24,11 @@ flatpak_list=(
     com.github.wwmm.easyeffects
     org.pipewire.Helvum
     org.musicbrainz.Picard
+    app.rufin.rufin
     com.github.huluti.Curtail
     org.jellyfin.JellyfinDesktop
     org.jeffvli.feishin
     com.github.jeromerobert.pdfarranger
-    com.github.taiko2k.tauonmb
     com.github.tchx84.Flatseal
     com.mattjakeman.ExtensionManager
     com.obsproject.Studio
@@ -38,7 +38,6 @@ flatpak_list=(
     com.rustdesk.RustDesk
     dev.geopjr.Calligraphy
     dev.vencord.Vesktop
-    io.github.flattool.Warehouse
     io.github.getnf.embellish
     io.github.giantpinkrobots.varia
     io.gitlab.news_flash.NewsFlash
